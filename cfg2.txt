@@ -1,0 +1,9 @@
+S ->  AB
+A ->  Aa | Aav | Aaa
+B ->  bBA | c
+C ->  dCB | f
+D ->  gDB | h
+
+E -> E + T | T
+T -> T * F | F
+F -> ( E ) | id

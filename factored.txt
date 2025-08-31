@@ -1,0 +1,7 @@
+S -> AB
+A -> 
+B -> bBA | c
+C -> dCB | f
+D -> gDB | h
+W -> Y | vY | aY
+Y -> aW | e
